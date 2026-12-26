@@ -1,166 +1,182 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:1a0a2e,100:0f3460&height=180&section=header&text=Nimesh%20Mihiranga&fontSize=44&fontColor=22D3EE&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Android%20App%20Developer&descSize=16&descColor=F8FAFC&descAlignY=58" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:22D3EE,50:7C3AED,100:FF6EC7&height=230&section=header&text=Nimesh%20Mihiranga&fontSize=52&fontColor=F8FAFC&animation=fadeIn&desc=Full%20Stack%20%E2%80%A2%20Android%20%E2%80%A2%20Automation&descSize=18&descAlignY=72" width="100%" alt="Nimesh Mihiranga" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%F0%9F%92%BB;Android+App+Developer+%F0%9F%93%B1;WhatsApp+Bot+Developer+%F0%9F%A4%96;Founder+of+Team+Black+Cat+%F0%9F%90%B1;Node.js+%7C+Express+%7C+MongoDB+%7C+Android;Building+Sakura+XD+%F0%9F%8C%B8" alt="Typing SVG" />
+<a href="https://nimesh.kurox.site">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Android+App+Developer;WhatsApp+Bot+Developer;Founder+of+Team+Black+Cat;Leader+of+Kurox+Developer+Team;Build+fast.+Think+deep.+Ship+clean." alt="Typing intro" />
 </a>
 
 <br/>
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94621584279)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://nimesh.kurox.site)
+[![Sakura XD](https://img.shields.io/badge/Sakura_XD-FF6EC7?style=for-the-badge&logo=whatsapp&logoColor=white)](https://saku.kurox.site)
+[![Liyaraa](https://img.shields.io/badge/Liyaraa-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://liyaraa.kurox.site)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94721584279)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/NimeshMihiranga)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://nimeshmihiranga.kozow.com)
-[![Sakura XD](https://img.shields.io/badge/Sakura_XD-FF6EC7?style=for-the-badge&logo=whatsapp&logoColor=white)](https://mezukamd.kozow.com)
 
-<img src="https://komarev.com/ghpvc/?username=NimeshMihiranga-Neno&color=22D3EE&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=NimeshMihiranga-Neno&color=7C3AED&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/NimeshMihiranga-Neno?style=flat-square&color=22D3EE&label=FOLLOWERS" alt="Followers" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+---
 
-## <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" alt="wave" /> Hi, I'm Nimesh Mihiranga (Neno)
+## 👋 About Me
 
-I'm a **self-taught Full Stack Developer and Android App Developer from Sri Lanka 🇱🇰**, and the founder of **🐱 Team Black Cat / Black Cat Studio**. I build mobile apps, WhatsApp bots, real-time dashboards and scraper APIs, and I care about shipping clean, fast and reliable software.
+```javascript
+const neno = {
+  name: "Nimesh Mihiranga",
+  location: "Sri Lanka 🇱🇰",
+  role: ["Full Stack Developer", "Android App Developer"],
+  founder: "Team Black Cat / Black Cat Studio 🐱",
+  leader: "Kurox Developer Team ⚡",
+  experience: "5 years, self-taught",
+  openSource: "10 npm modules",
+  freelance: "2 years on Fiverr",
+  currentlyBuilding: "Sakura XD V1",
+  learning: ["Multi-session architecture", "Real-time systems"],
+  openTo: ["Collaborations", "Freelance projects"],
+};
+```
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=7C3AED&center=true&vCenter=true&width=500&lines=Build+fast.;Think+deep.;Ship+clean." alt="Philosophy" />
-</div>
+---
+
+## 🎯 What I Do
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧑‍💻 About
-- 🔭 Currently building **[Sakura XD V1](https://mezukamd.kozow.com)** — WhatsApp bot + web dashboard
-- 📱 Building Android apps alongside full-stack web projects
-- 🌱 Deepening my skills in multi-session architecture & real-time systems
-- 🤝 Open to collaborations and freelance projects
-- ⚡ Fast learner, strong problem solver
-- 🌍 Based in Sri Lanka
+### 📱 Android Apps
+Native apps in Kotlin and Java with clean UI, Firebase and backend integration.
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 Specialties
-- 📱 Android app development
-- 🤖 WhatsApp bot development (Baileys, multi-session)
-- 🌐 Full-stack web dashboards (Node.js, Express, MongoDB)
-- 🕸️ Scraper APIs & service platforms
-- 🔐 Session & authentication management
-- ⏱️ Real-time systems
+### 🤖 WhatsApp Bots
+Multi-session Baileys bots with plugin architecture and MongoDB persistence.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Web Dashboards
+Glass-themed dashboards with live stats, animated UI and admin panels.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ APIs & Scrapers
+REST APIs, authentication, session management and scraper-as-a-service platforms.
 
 </td>
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,android,html,css,js,tailwind,nodejs,express,mongodb,firebase,git,github,linux,vscode,postman&theme=dark" alt="Tech stack icons" />
-</a>
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase&theme=dark" alt="Mobile stack" />
 
-<br/><br/>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" alt="Frontend stack" />
 
-| Area | Technologies |
-|:---|:---|
-| 📱 **Mobile** | Android · Android Studio · Kotlin · Java · Firebase |
-| 🎨 **Frontend** | HTML · CSS · JavaScript · Tailwind CSS |
-| ⚙️ **Backend** | Node.js · Express · REST APIs |
-| 🤖 **Bots** | Baileys (WhatsApp Web) · Multi-session · Plugin architecture |
-| 🗄️ **Database** | MongoDB · Firebase |
-| 🚀 **Tools & Deploy** | Git · GitHub · VS Code · Linux · Postman · Railway |
+**Backend & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend stack" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,npm&theme=dark" alt="Tools" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+---
 
-## 🔥 What I Build
-
-<div align="center">
-
-| | Service | Description |
-|:---:|:---|:---|
-| 📱 | **Android Apps** | Native Android apps with clean UI, backend integration and Firebase |
-| 🤖 | **WhatsApp Bots** | Multi-session bots on Baileys with plugin architecture & MongoDB persistence |
-| 🎨 | **Web Dashboards** | Glass-themed dashboards with live stats, animated UI and admin panels |
-| ⚙️ | **Backend & APIs** | REST APIs with Node.js & Express, plus session and auth management |
-| 🕸️ | **Scraper APIs** | Scraper-as-a-service for media & data sources |
-| 🔗 | **Full-Stack Apps** | End-to-end products — from UI to server to database |
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <div align="center">
 
 ### 🌸 Sakura XD V1
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=FF6EC7&center=true&vCenter=true&width=600&lines=Modular+command+architecture;Real-time+web+dashboard;Multi-session+management;Blue+sakura+theme+%F0%9F%8C%B8" alt="Sakura XD features" />
+[![Live](https://img.shields.io/badge/Visit_Live-FF6EC7?style=for-the-badge)](https://saku.kurox.site)
 
+</div>
+
+A full-featured WhatsApp bot with a real-time web dashboard and a blue sakura theme with animated canvas petals.
+
+```mermaid
+flowchart LR
+    U[📱 WhatsApp] <--> B[🤖 Baileys Multi-Session]
+    B --> P[🧩 Command Plugins]
+    B <--> S[⚙️ Node.js + Express]
+    S <--> D[(🍃 MongoDB)]
+    W[🖥️ Web Dashboard] <--> S
+```
+
+| Project | Description |
+|:---|:---|
+| 🕸️ **mezuka.api** | Scraper API platform powering streaming frontends |
+| ☁️ **Kurox Hosting** | Panel that deploys apps from a connected GitHub repo |
+
+---
+
+## 🧊 3D Contributions
+
+<div align="center">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</div>
+
+---
+
+## ⚡ Latest Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+---
+
+<details>
+<summary><b>🧠 How I Build (click to expand)</b></summary>
 <br/>
 
-<a href="https://mezukamd.kozow.com">
-  <img src="https://img.shields.io/badge/🌸_Visit_Sakura_XD-7C3AED?style=for-the-badge" alt="Visit Sakura XD" />
-</a>
+```mermaid
+flowchart LR
+    I[💡 Idea] --> D[📐 Design] --> C[💻 Code] --> T[🧪 Test] --> S[🚀 Ship] --> F[🔁 Feedback] --> D
+```
 
-</div>
+</details>
 
-A full-featured WhatsApp bot with a modular command architecture, a real-time web dashboard, and a signature blue sakura theme with animated canvas petal effects.
+---
 
-| Highlights | |
-|:---|:---|
-| 🧩 **Architecture** | Modular commands & plugin system |
-| 📡 **Dashboard** | Real-time stats and admin panel |
-| 👥 **Sessions** | Multi-session management |
-| 🎨 **Design** | Blue sakura theme with animated petals |
-| 🧰 **Stack** | Node.js · Express · MongoDB · Baileys |
-
-*Crafted with passion by Team Black Cat 🐱*
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NimeshMihiranga-Neno&show_icons=true&theme=radical&hide_border=true&bg_color=030712&title_color=22D3EE&icon_color=7C3AED&text_color=F8FAFC" width="48%" alt="GitHub stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NimeshMihiranga-Neno&theme=radical&hide_border=true&background=030712&stroke=22D3EE&ring=7C3AED&fire=22D3EE&currStreakLabel=F8FAFC" width="48%" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NimeshMihiranga-Neno&theme=radical" width="98%" alt="Profile details" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NimeshMihiranga-Neno&layout=compact&theme=radical&hide_border=true&bg_color=030712&title_color=22D3EE&text_color=F8FAFC" width="48%" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=NimeshMihiranga-Neno&theme=radical&hide_border=true&background=030712&ring=7C3AED&fire=22D3EE" width="49%" alt="Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NimeshMihiranga-Neno&theme=radical" width="49%" alt="Languages" />
 
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 📬 Let's Connect
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=22D3EE&center=true&vCenter=true&width=500&lines=Open+to+collaborations+%F0%9F%A4%9D;Let's+build+something+great+together!" alt="Contact" />
-
-📱 **WhatsApp:** [+94 621 584 279](https://wa.me/94721584279)
-
-✈️ **Telegram:** [@NimeshMihiranga](https://t.me/NimeshMihiranga)
-
-🌐 **Portfolio:** [nimesh.kurox.site](https://nimesh.kurox.site)
-
-🌸 **Sakura XD:** [saku.kurox.site](https://saku.kurox.site)
-
-</div>
-
-<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NimeshMihiranga-Neno&bg_color=030712&color=22D3EE&line=7C3AED&point=FF6EC7&area=true&hide_border=true" width="98%" alt="Activity graph" />
 
 <img src="https://raw.githubusercontent.com/NimeshMihiranga-Neno/NimeshMihiranga-neno/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 
+</div>
+
+---
+
+<div align="center">
+
+## 🤝 Let's Build Something Great
+
+**Have a project in mind?** Message me on [WhatsApp](https://wa.me/94721584279) or [Telegram](https://t.me/NimeshMihiranga).
+
 *"Code is the weapon. Team Black Cat pulls the trigger. 🐱"*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:1a0a2e,100:0f3460&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:7C3AED,100:FF6EC7&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
